@@ -1,0 +1,11 @@
+[Unit]
+Description=Post-failover PostgreSQL recovery inspection
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=30s
+Persistent=true
+Unit=post-failover-recovery.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,6 @@
+[Unit]
+Description=Post-failover PostgreSQL recovery inspection
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /root/post_failover_recovery.sh --execute
