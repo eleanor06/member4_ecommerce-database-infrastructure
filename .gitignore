@@ -1,0 +1,8 @@
+.pgpass
+*.sql
+*.dump
+*.backup
+*.pem
+*.key
+.env
+.ssh/
